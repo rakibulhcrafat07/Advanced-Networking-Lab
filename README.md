@@ -22,6 +22,7 @@ Companion repo for core ISP operations: [ISP-Network-Operations-Lab](https://git
 | [10-Monitoring-Automation](10-Monitoring-Automation/) | Visibility and automation | SNMP-LibreNMS-Zabbix, NetFlow-Traffic-Flow-ntopng, Ansible-RouterOS, Python-Netmiko, RouterOS-REST-API |
 | [11-Tunnels](11-Tunnels/) | Tunnels and overlay VPNs | EoIP, IPIP, VXLAN, IKEv2-Certificates, ZeroTier-Tailscale |
 | [12-Data-Center-Cloud](12-Data-Center-Cloud/) | Data center and cloud networking | Spine-Leaf-VXLAN-EVPN, AWS-Site-to-Site-VPN, AWS-VPC-Peering-Transit |
+| [13-Bangladesh-ISP-Context](13-Bangladesh-ISP-Context/) | Bangladesh ISP industry: IIG/NTTN/NIX, BDIX split, caches, BTRC compliance | BD-Internet-Ecosystem, BDIX-NIX-Peering, BDIX-International-Bandwidth-Split, Cache-CDN-Integration, BTRC-Log-Retention, CGNAT-Logging-Compliance, Regulatory-Content-Filtering, Reseller-Line-Operator-Model, License-Tier-Network-Design |
 
 ## Lab Template
 
@@ -90,6 +91,15 @@ Every lab folder contains:
 | `12-Data-Center-Cloud/Spine-Leaf-VXLAN-EVPN` | Modern DC fabric design | ⬜ Planned |
 | `12-Data-Center-Cloud/AWS-Site-to-Site-VPN` | On-prem MikroTik to AWS VPC over IPsec | ⬜ Planned |
 | `12-Data-Center-Cloud/AWS-VPC-Peering-Transit` | VPC peering and Transit Gateway basics | ⬜ Planned |
+| `13-Bangladesh-ISP-Context/BD-Internet-Ecosystem` | Submarine cable / ITC → IIG → NTTN → ISP → user: where each layer sits and how traffic flows | ⬜ Planned |
+| `13-Bangladesh-ISP-Context/BDIX-NIX-Peering` | eBGP peering with a National Internet Exchange (BDIX / ISPAB-NIX): what to announce and accept | ⬜ Planned |
+| `13-Bangladesh-ISP-Context/BDIX-International-Bandwidth-Split` | Separate BDIX (local) and international bandwidth: BDIX prefix address-list, mangle, queues per package | ⬜ Planned |
+| `13-Bangladesh-ISP-Context/Cache-CDN-Integration` | Connecting content caches (Google GGC, Meta FNA, Akamai etc.) and steering traffic to them with BGP | ⬜ Planned |
+| `13-Bangladesh-ISP-Context/BTRC-Log-Retention` | Keep user history, SNMP traffic and bandwidth-utilisation logs: syslog, RADIUS accounting, storage sizing | ⬜ Planned |
+| `13-Bangladesh-ISP-Context/CGNAT-Logging-Compliance` | CGNAT with port-block logging so a public IP + port + time maps back to one subscriber | ⬜ Planned |
+| `13-Bangladesh-ISP-Context/Regulatory-Content-Filtering` | Applying regulator block orders: DNS (RPZ) and address-list based blocking, change logging | ⬜ Planned |
+| `13-Bangladesh-ISP-Context/Reseller-Line-Operator-Model` | Reseller / local operator design: VLAN per reseller, PPPoE + RADIUS, per-reseller bandwidth | ⬜ Planned |
+| `13-Bangladesh-ISP-Context/License-Tier-Network-Design` | How licence tier (Nationwide / Divisional / District / Upazila) shapes upstream, NTTN and POP design | ⬜ Planned |
 
 ## Sanitization Rule
 
